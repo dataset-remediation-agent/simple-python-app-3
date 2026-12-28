@@ -1,0 +1,9 @@
+[project]
+name = "simple-python-app"
+version = "0.1.0"
+description = "A tiny Python toolkit app with deliberate CWEs, used as a fast remediation test target."
+requires-python = ">=3.9"
+dependencies = ["flask>=2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

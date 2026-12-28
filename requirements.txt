@@ -1,0 +1,4 @@
+# Dependencies resolve through the company's internal package registry. Nothing is
+# declared here: the build agent is configured by the platform's Host Rules.
+flask>=2.0
+pytest>=7.0
